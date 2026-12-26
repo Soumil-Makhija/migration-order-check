@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=65"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "migration-order-check"
+version = "0.1.0"
+description = "Read-only SQL migration sequence, duplicate version and empty-file checks"
+readme = "README.md"
+requires-python = ">=3.11"
+license = {text = "MIT"}
+authors = [{name = "Soumil Makhija"}]
+dependencies = []
+
+[project.scripts]
+migration-order-check = "migration_order_check.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
